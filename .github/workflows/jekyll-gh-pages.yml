@@ -69,7 +69,7 @@ jobs:
       - name: Execute notebook conversion script
         run: |
           source venv/bin/activate  # Activate virtual environment
-          python scripts/convert_notebooks.py  # Run notebook conversion
+          python -m scripts.convert_notebooks
           
       - name: Execute DOCX conversion script
         run: |
